@@ -39,6 +39,7 @@
 
 | &nbsp; | Project | Description | Tech |
 |:---:|---------|-------------|------|
+| 🏦 | [**Banking AI Assistant**](https://github.com/hasanhazirbulan/banking-ai-assistant) | Answers synthetic banking policy questions with citations and looks up demo account balances. [Evaluation report](https://github.com/hasanhazirbulan/banking-ai-assistant/blob/main/evaluation/analysis.md) | Python · Pydantic · LangGraph · MCP · FastAPI |
 | 🔍 | [**JobSwipe**](https://github.com/GulfemKupeli/JobSwipe-AI-Powered-Job-Matching-Platform) | AI job matching with swipe UX, Gemini-powered interview prep & ATS CV scoring | React 19 · TypeScript · Gemini AI |
 | 📚 | [**Learn.inc**](https://github.com/GulfemKupeli/Learn.inc-AI-Powered-Student-Productivity-App) | Student productivity app — NLP summarization & quiz generation from lecture notes | Flutter · Firebase · PyTorch |
 | 🤖 | [**ML Pipeline**](https://github.com/hasanhazirbulan/Automated-ML-Pipeline-App) | Visual n8n-style machine learning pipeline builder | TypeScript · Node.js |

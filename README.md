@@ -3,7 +3,7 @@
 # Hasan Hazırbulan
 
 **AI Engineer · Backend & Mobile Developer**
-İzmir, Türkiye
+İstanbul, Türkiye
 
 I build AI systems that hold up outside the notebook: models do the reading, plain code makes the decisions,<br/>
 and a person reviews what the checks flag. Every project ships with tests, CI and a demo you can run.
@@ -37,8 +37,9 @@ and a person reviews what the checks flag. Every project ships with tests, CI an
 | [**FieldCheck**](https://github.com/hasanhazirbulan/fieldcheck) | Offline-first equipment inspections with checklist sync and automated sync tests. | SwiftUI · FastAPI · SQLite |
 | [**Reelog**](https://github.com/hasanhazirbulan/watch_verse) | Movie & TV tracker: picks that fit your evening, shared watchlists, spoiler-safe recaps. iPhone and iPad. | Flutter · Firebase · TMDB |
 | [**Make Dinner Together**](https://github.com/hasanhazirbulan/make-dinner-together) | Splits a recipe between two cooks on two phones, with shared timers and handoffs. [Live](https://make-dinner-together.netlify.app) | JavaScript · PWA |
-| [**JobSwipe**](https://github.com/GulfemKupeli/JobSwipe-AI-Powered-Job-Matching-Platform) | Swipe-based job matching with Gemini interview prep and ATS CV scoring. | React · TypeScript · Gemini |
-| [**Learn.inc**](https://github.com/GulfemKupeli/Learn.inc-AI-Powered-Student-Productivity-App) | Study app that summarizes lecture notes and generates quizzes. | Flutter · Firebase · PyTorch |
+| **Anka** | Bilingual addiction recovery app, published on the App Store: craving SOS tools, daily check-ins and a 12-week progress calendar, no account needed. | React Native · Expo · TypeScript |
+| [**JobSwipe**](https://github.com/GulfemKupeli/JobSwipe-AI-Powered-Job-Matching-Platform) | Swipe-based job discovery that merges four job APIs into one PostgreSQL model, with Gemini interview prep and CV-to-job fit feedback. | React · TypeScript · PostgreSQL · Supabase · Gemini |
+| [**Learn.inc**](https://github.com/GulfemKupeli/Learn.inc-AI-Powered-Student-Productivity-App) | Study app that uses Gemini to summarize PDFs and generate quizzes and flashcards. | Flutter · Firebase · Gemini |
 
 ## AI engineering fundamentals
 
@@ -49,16 +50,17 @@ Small, reproducible projects I use to practice the basics deliberately, each wit
 
 ## Experience & education
 
-- **iOS Developer Intern**, LIMBIC Apps & Software · 2024
+- **AI Intern**, Bluesense AI · 2025: skin detection and rosacea subtype classification with image models
+- **iOS Developer Intern**, LIMBIC Apps & Software · 2024: AI-integrated SwiftUI apps
 - **Google Game & App Academy Scholar** · 2023–2024
 - **B.Sc. Computer Engineering**, İzmir Katip Çelebi University · 2021–2026
 - **Erasmus exchange**, West Pomeranian University of Technology, Poland · 2025
 
-Languages: English (fluent), German (basic), Polish (basic)
+Languages: English (B2), German (A2)
 
 ## Tech stack
 
 **AI / ML:** Python · PyTorch · scikit-learn · LangGraph · Claude API · Gemini · pgvector · MCP<br/>
 **Backend:** FastAPI · Node.js · TypeScript · PostgreSQL · Redis · SQLite · Docker<br/>
-**Mobile & web:** SwiftUI · Flutter · React<br/>
+**Mobile & web:** SwiftUI · Flutter · React Native · React<br/>
 **Practices:** automated tests · GitHub Actions CI · evaluation reports · reproducible demos

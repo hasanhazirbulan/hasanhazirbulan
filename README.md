@@ -40,12 +40,19 @@
 
 | &nbsp; | Project | Description | Tech |
 |:---:|---------|-------------|------|
+| 🎧 | [**Alder Lane · AI Support Routing**](https://github.com/hasanhazirbulan/ai-support-routing-poc) | Compare three classifiers on synthetic support tickets, correct a misrouted refund and see how handling time changes projected ROI. [Try it live](https://alder-lane-support.streamlit.app/) · [ROI report](https://github.com/hasanhazirbulan/ai-support-routing-poc/blob/main/ROI.md) | Python · Streamlit · scikit-learn · FastAPI |
 | 🛠️ | [**Build Until Hired**](https://github.com/hasanhazirbulan/build-until-hired) | AI engineering in small, reproducible projects: dataset audits, leakage-safe splits, ticket retrieval, a classifier built from scratch and a triage benchmark. [Project index](https://github.com/hasanhazirbulan/build-until-hired#project-index) | Python · Jupyter |
 | 🎬 | [**Reelog**](https://github.com/hasanhazirbulan/watch_verse) | Movie & TV tracker that helps you decide what to watch: time-budget picks, shared watchlists with friends, spoiler-safe recaps and six movie games. Adapts to iPad and iPhone Duo. [See the features](https://github.com/hasanhazirbulan/watch_verse#what-makes-it-different) | Flutter · Firebase · TMDB |
 | 🍳 | [**Make Dinner Together**](https://github.com/hasanhazirbulan/make-dinner-together) | Two-phone cooking app that splits a recipe between two cooks, with shared live timers and step handoffs. Installable PWA. [Try it live](https://make-dinner-together.netlify.app) | JavaScript · PWA · Netlify |
 | 📱 | [**FieldCheck**](https://github.com/hasanhazirbulan/fieldcheck) | Guides technicians through equipment inspections and syncs checklists saved offline. [Watch the demo](https://github.com/hasanhazirbulan/fieldcheck#quick-demo) | SwiftUI · FastAPI · SQLite |
 | 🧾 | [**Invoice Review Assistant**](https://github.com/hasanhazirbulan/invoice-review-assistant) | Extracts PDF invoice fields, checks totals, and routes discrepancies to human review. [Watch the demo](https://github.com/hasanhazirbulan/invoice-review-assistant#quick-demo) | Python · Poppler · SQLite · Docker |
 | 🏦 | [**Banking AI Assistant**](https://github.com/hasanhazirbulan/banking-ai-assistant) | Answers synthetic banking policy questions with citations and looks up demo account balances. [Evaluation report](https://github.com/hasanhazirbulan/banking-ai-assistant/blob/main/evaluation/analysis.md) | Python · Pydantic · LangGraph · MCP · FastAPI |
+
+<a href="https://alder-lane-support.streamlit.app/"><img src="https://raw.githubusercontent.com/hasanhazirbulan/ai-support-routing-poc/main/docs/routing-replay.gif" width="600" alt="Alder Lane replay showing a reviewer correcting a refund ticket from Returns to Billing"/></a>
+
+<sub>Illustrated replay · All three models chose Returns. The reviewer corrected the ticket to Billing.</sub>
+
+[**Open the live demo ↗**](https://alder-lane-support.streamlit.app/)
 
 </div>
 

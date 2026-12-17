@@ -51,7 +51,7 @@ Small, reproducible projects I use to practice the basics deliberately, each wit
 
 ## Experience & education
 
-- **AI Engineering Intern**, Bluesense AI: trained a YOLO11n-seg model to segment erythematotelangiectatic rosacea (ETR) on 68 images I collected and annotated (63.0% mask mAP@50 on a small validation set), and co-wrote the team's [research review](https://github.com/hasanhazirbulan/Rosacea) of deep learning methods for rosacea classification
+- **AI Engineering Intern**, Bluesense AI · 2026: trained a YOLO11n-seg model to segment erythematotelangiectatic rosacea (ETR) on 68 images I collected and annotated (63.0% mask mAP@50 on a small validation set), and co-wrote the team's [research review](https://github.com/hasanhazirbulan/Rosacea) of deep learning methods for rosacea classification
 - **iOS Developer Intern**, LIMBIC Apps & Software · 2024: AI-integrated SwiftUI apps
 - **Google Game & App Academy Scholar** · 2023–2024
 - **B.Sc. Computer Engineering**, İzmir Katip Çelebi University · 2021–2026
